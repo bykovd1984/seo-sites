@@ -14,7 +14,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rows = loadContent(root);
 const scheduled = rows.filter(row => row.metadata.publishAt).sort((a, b) => a.metadata.publishAt.localeCompare(b.metadata.publishAt));
 
-test('Kyiv releases are daily from 2 November and twice daily from 9 November', () => {
+test('Kyiv schedule switches to two guides on 9 November and three on 13 December 2026', () => {
   const clock = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/Kyiv', year: 'numeric', month: '2-digit', day: '2-digit',
     hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
@@ -22,18 +22,19 @@ test('Kyiv releases are daily from 2 November and twice daily from 9 November', 
   assert.equal(rows.length - scheduled.length, 10);
   assert.ok(scheduled.length >= 7 + 14, 'The first twice-daily week needs fourteen articles');
   let day = new Date('2026-11-02T00:00:00.000Z');
-  let expectedHour = '09';
+  let slot = 0;
   for (const row of scheduled) {
     const timestamp = new Date(row.metadata.publishAt);
     const local = Object.fromEntries(clock.formatToParts(timestamp).map(part => [part.type, part.value]));
     const expectedDay = day.toISOString().slice(0, 10);
     assert.equal([local.year, local.month, local.day].join('-'), expectedDay, row.slug);
-    assert.deepEqual([local.hour, local.minute, local.second, timestamp.getUTCMilliseconds()], [expectedHour, '00', '00', 0], row.slug);
-    if (expectedDay >= '2026-11-09' && expectedHour === '09') {
-      expectedHour = '18';
-    } else {
+    const hours = expectedDay >= '2026-12-13' ? ['08', '14', '20']
+      : expectedDay >= '2026-11-09' ? ['09', '18'] : ['09'];
+    assert.deepEqual([local.hour, local.minute, local.second, timestamp.getUTCMilliseconds()], [hours[slot], '00', '00', 0], row.slug);
+    slot++;
+    if (slot === hours.length) {
       day.setUTCDate(day.getUTCDate() + 1);
-      expectedHour = '09';
+      slot = 0;
     }
   }
 });

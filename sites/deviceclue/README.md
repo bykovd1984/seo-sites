@@ -29,7 +29,7 @@ npm run smoke
 ## Structure
 
 - `content/catalog.json`: article identity, quick answers, scope, categories, related guides and source citations.
-- `content/*.md`: sixteen full English articles; six use the daily release schedule in `PUBLICATION.md`.
+- `content/*.md`: English guides with publication times listed in `content/catalog.json`.
 - `scripts/seed.mjs`: validates content and creates an atomic SQLite snapshot. Re-run after editing content.
 - `db/repository.ts`: read-only SQLite queries. No account or user database.
 - `app/`: server-only templates for home, topics, date-filtered guides, search, about, privacy, 404, robots, sitemap and health. React renders these templates on the server; no React runtime or hydration data is sent to browsers.
@@ -93,7 +93,7 @@ Delivery uses batches of up to 50, a 1.5-second timeout and bounded retries, wit
 
 ## Daily publication
 
-`content/catalog.json` contains the current publication schedule. Entries without a `publishAt` timestamp are public immediately. From 2 to 8 November 2026, one guide went live each day at 09:00 Europe/Kyiv. From 9 November, the queue releases two guides per day at 09:00 and 18:00 Europe/Kyiv. Store each timestamp in canonical UTC (`YYYY-MM-DDTHH:mm:ss.sssZ`).
+`content/catalog.json` contains the current publication schedule. Entries without a `publishAt` timestamp are public immediately. From 2 to 8 November 2026, one guide went live each day at 09:00 Europe/Kyiv. From 9 November through 12 December 2026, two guides went live each day at 09:00 and 18:00. Starting 13 December 2026, schedule three guides per day at 08:00, 14:00 and 20:00 Europe/Kyiv. Store each timestamp in canonical UTC (`YYYY-MM-DDTHH:mm:ss.sssZ`).
 
 The read-only repository evaluates the current clock for every lookup, count and search. Home, topics, guides and sitemap are dynamic, so a release needs no rebuild, cron or manual deployment. Before release the guide returns 404 and is excluded from listings, search, structured data and sitemap. Contextual links are plain text until their target is available. Browser tabs already open need a reload; search-engine discovery is not instantaneous.
 
