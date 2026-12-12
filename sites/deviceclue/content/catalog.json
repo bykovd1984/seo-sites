@@ -2822,9 +2822,14 @@
         "title": "Samsung UK washing-machine code table",
         "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
         "note": "Lists the water supply, drainage and temperature codes cited in the article."
+      },
+      {
+        "title": "Samsung panel with Delay End and Start/Pause",
+        "url": "https://www.samsung.com/ph/support/home-appliances/how-can-i-use-the-delay-end-function-on-my-washing-machine/",
+        "note": "See the reference for “The clock is counting down but the wash has not started”."
       }
     ],
-    "checkedDate": "2026-11-15",
+    "checkedDate": "2026-12-12",
     "publishAt": "2026-12-04T16:00:00.000Z"
   },
   {
@@ -3941,5 +3946,1639 @@
     ],
     "checkedDate": "2026-11-24",
     "publishAt": "2026-12-16T16:00:00.000Z"
+  },
+  {
+    "slug": "avaya-extension-display-name",
+    "brand": "Avaya",
+    "type": "Phone settings",
+    "answer": "On a 9504 or 9508 running IP Office Basic Edition R11.1, open Admin → Telephone Programming → Extension Name. Clear the old entry, choose Enter and save the new name with OK.",
+    "scope": "These steps assume the 9500 Series Basic Edition menu and permission to edit your own extension. Other IP Office deployments may require an administrator.",
+    "takeaway": "Check the spelling on a colleague’s display during an internal call before editing separate address book entries.",
+    "category": "devices",
+    "title": "How to change the name on an Avaya 9504 or 9508 extension",
+    "shortTitle": "How to change the name on an Avaya 9504 or 9508 extension",
+    "description": "On a 9504 or 9508 running IP Office Basic Edition R11.1, open Admin → Telephone Programming → Extension Name.",
+    "diagram": "controls",
+    "tags": [
+      "Avaya",
+      "avaya",
+      "extension",
+      "display",
+      "name"
+    ],
+    "related": [
+      "avaya-phone-do-not-disturb"
+    ],
+    "sources": [
+      {
+        "title": "Avaya Basic Edition 9500 Series guide, section 8.1",
+        "url": "https://support.avaya.com/css/public/documents/101090187#page=56",
+        "note": "These steps assume the 9500 Series Basic Edition menu and permission to edit your own extension. Other IP Office deployments may require an administrator."
+      },
+      {
+        "title": "Avaya's instructions for editing a 9500 Series contact",
+        "url": "https://documentation.avaya.com/en-us/home/bundle/ip-office/ipoffice9500user/contacts/editing-a-contact.html",
+        "note": "Guide section — When the wrong name is in your personal contacts"
+      },
+      {
+        "title": "Avaya IP Office Manager user display-name settings",
+        "url": "https://documentation.avaya.com/en-us/home/bundle/ip-office/ipofficemanager-12-2/user/user.html",
+        "note": "Guide section — If you cannot find Extension Name"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-17T07:00:00.000Z"
+  },
+  {
+    "slug": "hp-41-07-12-tray-2",
+    "brand": "HP",
+    "type": "Printer errors",
+    "answer": "HP identifies 41.07.12 as a delay feeding paper from Tray 2 with Auto Sense (Normal). Restart the printer and check the paper guides, stack and tray settings before considering parts.",
+    "scope": "The paper-type mapping comes from HP’s 41.07.Y2 table for the documented LaserJet series. Check the full code against the exact product.",
+    "takeaway": "A pickup delay is a symptom. Note whether the first sheet moves and whether a different supported paper type changes the result.",
+    "category": "devices",
+    "title": "HP printer error 41.07.12 and how to check Tray 2",
+    "shortTitle": "HP printer error 41.07.12 and how to check Tray 2",
+    "description": "HP identifies 41.07.12 as a delay feeding paper from Tray 2 with Auto Sense (Normal).",
+    "diagram": "controls",
+    "tags": [
+      "HP",
+      "hp",
+      "41",
+      "07",
+      "12",
+      "tray",
+      "2"
+    ],
+    "related": [
+      "printer-bypass-tray"
+    ],
+    "sources": [
+      {
+        "title": "HP 41.07.Y2 troubleshooting",
+        "url": "https://support.hp.com/us-en/document/ish_1688914-118252-16",
+        "note": "The paper-type mapping comes from HP’s 41.07.Y2 table for the documented LaserJet series. Check the full code against the exact product."
+      },
+      {
+        "title": "HP 41.07.12 guidance",
+        "url": "https://support.hp.com/ca-en/document/ish_1691909-102515-16",
+        "note": "Guide section — When to contact service"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-17T16:00:00.000Z"
+  },
+  {
+    "slug": "smeg-sf9315xr-cancel-minute-minder",
+    "brand": "Smeg",
+    "type": "Timer settings",
+    "answer": "Hold the SF9315XR menu key for two seconds and press minus and plus together to cancel a running minute minder. If it has already finished, press either key to silence the buzzer.",
+    "scope": "The instructions cover the three-key programmer on the SF9315XR. Smeg also makes ovens with rotary and analog timers.",
+    "takeaway": "The bell is a reminder. Turn off the heating function separately when you want cooking to stop.",
+    "category": "ovens",
+    "title": "How to cancel the minute minder on a Smeg SF9315XR oven",
+    "shortTitle": "How to cancel the minute minder on a Smeg SF9315XR oven",
+    "description": "Hold the SF9315XR menu key for two seconds and press minus and plus together to cancel a running minute minder.",
+    "diagram": "smeg",
+    "tags": [
+      "Smeg",
+      "smeg",
+      "sf9315xr",
+      "cancel",
+      "minute",
+      "minder"
+    ],
+    "related": [
+      "smeg-oven-clock"
+    ],
+    "sources": [
+      {
+        "title": "Smeg SF9315XR instructions, minute minder",
+        "url": "https://smeg-tr.com/wp-content/uploads/2017/05/SF9315XR-914775632-EN.pdf#page=18",
+        "note": "The instructions cover the three-key programmer on the SF9315XR. Smeg also makes ovens with rotary and analog timers."
+      },
+      {
+        "title": "Smeg analog programmer example",
+        "url": "https://smeg-tr.com/wp-content/uploads/2014/12/SFP750PZ-914776016-EN.pdf#page=18",
+        "note": "Guide section — If your oven has a different timer"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-18T07:00:00.000Z"
+  },
+  {
+    "slug": "kyocera-fax-u01095",
+    "brand": "Kyocera",
+    "type": "Fax errors",
+    "answer": "U01094 and U01095 both fall within Kyocera’s U01000–U01097 transmission error range. Check the job result, retry an unsuccessful fax and consider a lower TX Start Speed if the issue repeats.",
+    "scope": "This explanation uses the ECOSYS MA4500fx fax table and the Fax System 12 R3 guide covering TASKalfa 3252ci. Confirm the installed fax option.",
+    "takeaway": "Record the destination, exact result and time of the failed transmission. A recurring failure at one number can be a useful clue.",
+    "category": "devices",
+    "title": "What do Kyocera fax errors U01094 and U01095 mean?",
+    "shortTitle": "What do Kyocera fax errors U01094 and U01095 mean?",
+    "description": "U01094 and U01095 both fall within Kyocera’s U01000–U01097 transmission error range.",
+    "diagram": "controls",
+    "tags": [
+      "Kyocera",
+      "kyocera",
+      "fax",
+      "u01095"
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Kyocera fax error table",
+        "url": "https://dam.kyoceradocumentsolutions.com/content/dam/gdam_dc/dc_global/document/manual/product_084/FAX_ECOSYSMA4500fx_EN_202301.pdf#page=180",
+        "note": "This explanation uses the ECOSYS MA4500fx fax table and the Fax System 12 R3 guide covering TASKalfa 3252ci. Confirm the installed fax option."
+      },
+      {
+        "title": "Fax System 12 guide for the 3252ci",
+        "url": "https://www.manualowl.com/m/Kyocera/TASKalfa-3252ci/Manual/478331",
+        "note": "Manufacturer documentation reproduced by manualowl.com."
+      },
+      {
+        "title": "R3 error table on page 232",
+        "url": "https://www.manualowl.com/m/Kyocera/TASKalfa-2552ci/Manual/478348?page=232",
+        "note": "Manufacturer documentation reproduced by manualowl.com."
+      },
+      {
+        "title": "Kyocera fax troubleshooting",
+        "url": "https://www.kyoceradocumentsolutions.com/asia/download/document/2M7KMEN001_01.pdf#page=169",
+        "note": "Guide section — Give support the right details"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-18T16:00:00.000Z"
+  },
+  {
+    "slug": "behringer-x32-compact-usb-not-recognized",
+    "brand": "Behringer",
+    "type": "Recording",
+    "answer": "Use the USB port beside the X32 Compact display for the two-track recorder. Check the flash drive on a computer for FAT12, FAT16 or FAT32 before trying a different stick.",
+    "scope": "This is the built-in recorder on the X32 Compact. A computer connected through a rear expansion card uses a separate interface.",
+    "takeaway": "A known working FAT-formatted stick helps separate a file system problem from a recorder-port issue. Back up files before formatting.",
+    "category": "devices",
+    "title": "Behringer X32 Compact does not recognize a USB drive",
+    "shortTitle": "Behringer X32 Compact does not recognize a USB drive",
+    "description": "Use the USB port beside the X32 Compact display for the two-track recorder.",
+    "diagram": "controls",
+    "tags": [
+      "Behringer",
+      "behringer",
+      "x32",
+      "compact",
+      "usb",
+      "not",
+      "recognized"
+    ],
+    "related": [
+      "behringer-x32-computer-audio",
+      "windows-safe-usb-removal"
+    ],
+    "sources": [
+      {
+        "title": "Behringer X32 Compact user manual, recorder section",
+        "url": "https://qed-productions.com/downloads/behringer/behringer-x32-compact-user-manual.pdf#page=33",
+        "note": "Manufacturer documentation reproduced by qed-productions.com."
+      },
+      {
+        "title": "Behringer X32 Compact product information",
+        "url": "https://behringer.com/de/products/0603-AAB",
+        "note": "Guide section — Check the connection"
+      },
+      {
+        "title": "Behringer X-USB interface",
+        "url": "https://www.behringer.com/en/products/0606-ABV",
+        "note": "Guide section — Separate the two USB functions"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-19T07:00:00.000Z"
+  },
+  {
+    "slug": "aeg-mcd1751e-microwave-clock",
+    "brand": "AEG",
+    "type": "Clock settings",
+    "answer": "Hold COOKING MODE for three seconds for a 12-hour clock. Press it once more for 24 hours. Turn the TIMER/WEIGHT/POWER knob to set each value and confirm each with COOKING MODE.",
+    "scope": "The sequence applies to the AEG MCD1751E and MCD1761E combination microwaves with the matching control labels.",
+    "takeaway": "Select the display format before setting the hour. The last press of COOKING MODE starts the clock.",
+    "category": "ovens",
+    "title": "How to set the clock on an AEG MCD1751E or MCD1761E microwave",
+    "shortTitle": "How to set the clock on an AEG MCD1751E or MCD1761E microwave",
+    "description": "Hold COOKING MODE for three seconds for a 12-hour clock. Press it once more for 24 hours.",
+    "diagram": "clock",
+    "tags": [
+      "AEG",
+      "aeg",
+      "mcd1751e",
+      "microwave",
+      "clock"
+    ],
+    "related": [
+      "miele-m8260-2-set-clock"
+    ],
+    "sources": [
+      {
+        "title": "AEG MCD1751E/MCD1761E instructions, clock setting",
+        "url": "https://manualsdump.com/en/manuals/aeg-mcd1761e-mcd1751e/66497/9",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      },
+      {
+        "title": "AEG control-panel description",
+        "url": "https://manualsdump.com/en/manuals/aeg-mcd1761e-mcd1751e/66497/8",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-19T16:00:00.000Z"
+  },
+  {
+    "slug": "carrier-30rap-a152",
+    "brand": "Carrier",
+    "type": "Chiller alarms",
+    "answer": "In Carrier’s 30RAP-8T guide, A152 reports zero available capacity because alarms or alerts have stopped both circuits. Record the associated codes for each circuit.",
+    "scope": "The description refers to the 30RAP-8T control revision. Only a qualified service provider should investigate internal chiller faults.",
+    "takeaway": "Save the complete alarm history before a service visit. A152 alone cannot identify the part or condition responsible.",
+    "category": "cooling",
+    "title": "What does Carrier 30RAP alarm A152 mean?",
+    "shortTitle": "What does Carrier 30RAP alarm A152 mean?",
+    "description": "In Carrier’s 30RAP-8T guide, A152 reports zero available capacity because alarms or alerts have stopped both circuits.",
+    "diagram": "controls",
+    "tags": [
+      "Carrier",
+      "carrier",
+      "30rap",
+      "a152"
+    ],
+    "related": [
+      "carrier-30rap-t114",
+      "carrier-30rap-t197"
+    ],
+    "sources": [
+      {
+        "title": "Carrier 30RAP-8T alarm table",
+        "url": "https://www.shareddocs.com/hvac/docs/1005/Public/0E/30RAP-8T.pdf#page=82",
+        "note": "The description refers to the 30RAP-8T control revision. Only a qualified service provider should investigate internal chiller faults."
+      },
+      {
+        "title": "Carrier A152 description",
+        "url": "https://www.shareddocs.com/hvac/docs/1005/Public/0E/30RAP-8T.pdf#page=96",
+        "note": "Guide section — Does A152 reset?"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-20T07:00:00.000Z"
+  },
+  {
+    "slug": "brother-hl-2140-green-tab",
+    "brand": "Brother",
+    "type": "Print quality",
+    "answer": "Slide the green tab across the drum unit several times to clean the corona wire. Return it to the marked home position before reinstalling the assembly to avoid a vertical stripe.",
+    "scope": "Brother documents the illustrated procedure for the HL-2140, HL-2150N and HL-2170W series. Other drum assemblies may look different.",
+    "takeaway": "Check the home mark before closing the cover. If the warning persists, record which lights flash together.",
+    "category": "devices",
+    "title": "What is the green tab in a Brother HL-2140 drum unit?",
+    "shortTitle": "What is the green tab in a Brother HL-2140 drum unit?",
+    "description": "Slide the green tab across the drum unit several times to clean the corona wire.",
+    "diagram": "controls",
+    "tags": [
+      "Brother",
+      "brother",
+      "hl",
+      "2140",
+      "green",
+      "tab"
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Brother corona-wire instructions",
+        "url": "https://support.brother.com/g/b/faqend.aspx?c=as_ot&faqid=faq00000208_021&lang=en&prod=hl2140_all",
+        "note": "Brother documents the illustrated procedure for the HL-2140, HL-2150N and HL-2170W series. Other drum assemblies may look different."
+      },
+      {
+        "title": "Brother’s persistent Drum Error guidance",
+        "url": "https://support.brother.com/g/b/faqend.aspx?c=ae&faqid=faq00002485_000&lang=en&prod=hl2140_all",
+        "note": "Guide section — Read the indicator lights"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-20T16:00:00.000Z"
+  },
+  {
+    "slug": "canon-r6-mark-ii-ae-lock",
+    "brand": "Canon",
+    "type": "Exposure settings",
+    "answer": "Focus with a half-press, press the AE Lock button and recompose. Keep holding the button for another frame if you want to retain the same metered exposure.",
+    "scope": "This is the EOS R6 Mark II with standard controls. Metering mode, focus mode and custom button assignments affect the result.",
+    "takeaway": "Look for the lock icon and compare two compositions. Changing where you meter can matter more than changing the frame.",
+    "category": "devices",
+    "title": "How to use AE Lock on a Canon EOS R6 Mark II",
+    "shortTitle": "How to use AE Lock on a Canon EOS R6 Mark II",
+    "description": "Focus with a half-press, press the AE Lock button and recompose. Keep holding the button for another frame if you want to retain the same metered exposure.",
+    "diagram": "controls",
+    "tags": [
+      "Canon",
+      "canon",
+      "r6",
+      "mark",
+      "ii",
+      "ae",
+      "lock"
+    ],
+    "related": [
+      "canon-auto-lighting-optimizer",
+      "canon-r6-mark-ii-depth-of-field-preview"
+    ],
+    "sources": [
+      {
+        "title": "Canon EOS R6 Mark II exposure lock",
+        "url": "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-1_0090.html",
+        "note": "This is the EOS R6 Mark II with standard controls. Metering mode, focus mode and custom button assignments affect the result."
+      },
+      {
+        "title": "Canon metering mode guide",
+        "url": "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-1_0190.html",
+        "note": "Guide section — Half-press and the AE Lock button"
+      },
+      {
+        "title": "Canon custom controls",
+        "url": "https://cam.start.canon/en/C012/manual/html/UG-09_Custom_0030.html",
+        "note": "Guide section — When it does not work as expected"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-21T07:00:00.000Z"
+  },
+  {
+    "slug": "hpe-smart-storage-administrator-boot",
+    "brand": "HPE",
+    "type": "Server startup",
+    "answer": "On the ProLiant DL360 Gen9 with Smart Array, press F10 at startup to launch Intelligent Provisioning. Open Smart Storage Administrator from the maintenance tools.",
+    "scope": "The DL360 Gen9 route requires an available Intelligent Provisioning environment. The separate F5 example applies to the cited Gen8 server.",
+    "takeaway": "Check the generation and provisioning environment before planning a restart. Viewing drive status requires no array changes.",
+    "category": "devices",
+    "title": "How to open HPE Smart Storage Administrator at startup",
+    "shortTitle": "How to open HPE Smart Storage Administrator at startup",
+    "description": "On the ProLiant DL360 Gen9 with Smart Array, press F10 at startup to launch Intelligent Provisioning.",
+    "diagram": "controls",
+    "tags": [
+      "HPE",
+      "hpe",
+      "smart",
+      "storage",
+      "administrator",
+      "boot"
+    ],
+    "related": [
+      "asus-boot-override"
+    ],
+    "sources": [
+      {
+        "title": "HPE DL360 Gen9 user guide",
+        "url": "https://support.hpe.com/hpesc/public/api/document/c04441974?v=1775138520000#page=26",
+        "note": "The DL360 Gen9 route requires an available Intelligent Provisioning environment. The separate F5 example applies to the cited Gen8 server."
+      },
+      {
+        "title": "HPE DL380e Gen8 service guide",
+        "url": "https://support.hpe.com/hpesc/public/api/document/c03413095?v=1681980532000#page=76",
+        "note": "Guide section — Use F10 and the maintenance menu"
+      },
+      {
+        "title": "HPE guidance on a disabled provisioning environment",
+        "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=sf000109658en_us&docLocale=en_US",
+        "note": "Guide section — If F10 does not open the tool"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-21T16:00:00.000Z"
+  },
+  {
+    "slug": "oven-broil-element-top",
+    "brand": "Whirlpool",
+    "type": "Cooking modes",
+    "answer": "On an electric oven with an upper broiler, look at the ceiling of the oven cavity. The broil element directs intense heat toward the surface of the food beneath it.",
+    "scope": "This example covers an upper electric broiler. A separate broiler drawer, a gas burner or a concealed element requires model-specific guidance.",
+    "takeaway": "Identify the broiler location and follow that model’s rack chart. The top element’s appearance during Bake cannot diagnose a Broil problem.",
+    "category": "ovens",
+    "title": "Where is the broil element in an electric oven?",
+    "shortTitle": "Where is the broil element in an electric oven?",
+    "description": "On an electric oven with an upper broiler, look at the ceiling of the oven cavity.",
+    "diagram": "controls",
+    "tags": [
+      "Whirlpool",
+      "oven",
+      "broil",
+      "element",
+      "top"
+    ],
+    "related": [
+      "beko-oven-symbols"
+    ],
+    "sources": [
+      {
+        "title": "Whirlpool broiler locations and heating methods",
+        "url": "https://www.whirlpool.com/blog/kitchen/what-is-a-broiler.html?driver=contentCard",
+        "note": "This example covers an upper electric broiler. A separate broiler drawer, a gas burner or a concealed element requires model-specific guidance."
+      },
+      {
+        "title": "Whirlpool rack and pan guidance",
+        "url": "https://producthelp.whirlpool.com/Cooking/Wall_Ovens_and_Ranges/Product_Info/Oven_Product_Assistance/Helpful_Tips_for_Broiling_in_Oven_or_Range",
+        "note": "Guide section — Broil versus bake"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-22T07:00:00.000Z"
+  },
+  {
+    "slug": "scansnap-ix1600-brake-roller",
+    "brand": "ScanSnap",
+    "type": "Scanner maintenance",
+    "answer": "The iX1600 brake roller helps separate sheets during feeding. PFU supplies it with the pick roller in set PA03656-0001 and gives a replacement guideline of 200,000 sheets or one year.",
+    "scope": "These intervals and the set number refer to PFU’s ScanSnap iX1600 specifications. Paper and operating conditions affect actual wear.",
+    "takeaway": "Check the roller set count and the document type. Reset the consumable counter after installing the new set.",
+    "category": "devices",
+    "title": "What does the brake roller do on a ScanSnap iX1600?",
+    "shortTitle": "What does the brake roller do on a ScanSnap iX1600?",
+    "description": "The iX1600 brake roller helps separate sheets during feeding.",
+    "diagram": "controls",
+    "tags": [
+      "ScanSnap",
+      "scansnap",
+      "ix1600",
+      "brake",
+      "roller"
+    ],
+    "related": [
+      "scansnap-ix1600-carrier-sheet"
+    ],
+    "sources": [
+      {
+        "title": "ScanSnap iX1600 product details",
+        "url": "https://www.pfu.ricoh.com/global/scanners/scansnap/ix1600/index.html",
+        "note": "These intervals and the set number refer to PFU’s ScanSnap iX1600 specifications. Paper and operating conditions affect actual wear."
+      },
+      {
+        "title": "PFU roller-set replacement instructions",
+        "url": "https://www.pfu.ricoh.com/imaging/downloads/manual/scansnap_help/en/pc/topic/ma_consumable_rollerset.html?model=ix1600",
+        "note": "Guide section — When should the roller set be replaced?"
+      },
+      {
+        "title": "ScanSnap roller replacement FAQ",
+        "url": "https://scansnap-faq.pfu.ricoh.com/hc/en-us/articles/27607376238361-How-can-I-replace-rollers",
+        "note": "Guide section — Check the correct part and model"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-22T16:00:00.000Z"
+  },
+  {
+    "slug": "carrier-30rap-t197",
+    "brand": "Carrier",
+    "type": "Chiller alerts",
+    "answer": "Carrier’s 30RAP-8T table assigns T197 to loss of cooler flow while pump 2 is running. It reports an open flow-switch signal after flow had first been established.",
+    "scope": "Match the installed controls to revision 30RAP-8T before using this interpretation. Other Carrier controls can assign a different meaning to T197.",
+    "takeaway": "Record the revision, pump number and other alarms. Leave the cause investigation and reset to a qualified chiller technician.",
+    "category": "cooling",
+    "title": "Carrier 30RAP T197 and loss of flow while pump 2 runs",
+    "shortTitle": "Carrier 30RAP T197 and loss of flow while pump 2 runs",
+    "description": "Carrier’s 30RAP-8T table assigns T197 to loss of cooler flow while pump 2 is running.",
+    "diagram": "controls",
+    "tags": [
+      "Carrier",
+      "carrier",
+      "30rap",
+      "t197"
+    ],
+    "related": [
+      "carrier-30rap-a152"
+    ],
+    "sources": [
+      {
+        "title": "Carrier 30RAP-8T alert table",
+        "url": "https://www.shareddocs.com/hvac/docs/1005/Public/0E/30RAP-8T.pdf#page=83",
+        "note": "Match the installed controls to revision 30RAP-8T before using this interpretation. Other Carrier controls can assign a different meaning to T197."
+      },
+      {
+        "title": "Carrier detailed alert descriptions",
+        "url": "https://www.shareddocs.com/hvac/docs/1005/Public/0E/30RAP-8T.pdf#page=97",
+        "note": "Guide section — What the controller does"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-23T07:00:00.000Z"
+  },
+  {
+    "slug": "canon-r6-mark-ii-sensor-cleaning",
+    "brand": "Canon",
+    "type": "Camera maintenance",
+    "answer": "Set the EOS R6 Mark II on a stable surface. Select Sensor cleaning → Clean now and confirm OK. A shutter sound during this process is normal, and the camera saves no photograph.",
+    "scope": "This covers built-in cleaning on the EOS R6 Mark II. Physical cleaning of the sensor surface requires different precautions.",
+    "takeaway": "Let the cycle finish and compare fresh images. Repeated immediate cleaning cycles offer little extra benefit.",
+    "category": "devices",
+    "title": "How to run sensor cleaning on a Canon EOS R6 Mark II",
+    "shortTitle": "How to run sensor cleaning on a Canon EOS R6 Mark II",
+    "description": "Set the EOS R6 Mark II on a stable surface. Select Sensor cleaning → Clean now and confirm OK.",
+    "diagram": "controls",
+    "tags": [
+      "Canon",
+      "canon",
+      "r6",
+      "mark",
+      "ii",
+      "sensor",
+      "cleaning"
+    ],
+    "related": [
+      "canon-r6-mark-ii-ae-lock",
+      "canon-r6-mark-ii-depth-of-field-preview"
+    ],
+    "sources": [
+      {
+        "title": "Canon sensor-cleaning instructions",
+        "url": "https://cam.start.canon/en/C012/manual/html/UG-08_Set-up_0300.html",
+        "note": "This covers built-in cleaning on the EOS R6 Mark II. Physical cleaning of the sensor surface requires different precautions."
+      },
+      {
+        "title": "Canon setup menu reference",
+        "url": "https://cam.start.canon/en/C012/manual/html/UG-08_Set-up_0020.html",
+        "note": "Guide section — Find the menu"
+      },
+      {
+        "title": "Canon troubleshooting guide",
+        "url": "https://cam.start.canon/en/C012/manual/html/UG-10_Reference_0060.html",
+        "note": "Guide section — Understand the cleaning sound"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-23T16:00:00.000Z"
+  },
+  {
+    "slug": "samsung-microwave-eco-mode",
+    "brand": "Samsung",
+    "type": "Display settings",
+    "category": "ovens",
+    "title": "Why did the clock disappear on my Samsung microwave in Eco mode?",
+    "answer": "On the Samsung MG23K3575AS/SV, Eco mode blanks the idle display to save energy. Open the door or press STOP/ECO once while the oven is idle to bring back the clock.",
+    "scope": "The two ways to wake the display apply to the MG23K3575AS/SV. The CE107FT-S/SLI instructions specify opening the door.",
+    "takeaway": "If the clock returns when you open the door, check the idle setting before trying to set the time again.",
+    "shortTitle": "Why did the clock disappear on my Samsung microwave in Eco mode?",
+    "description": "On the Samsung MG23K3575AS/SV, Eco mode blanks the idle display to save energy.",
+    "diagram": "clock",
+    "tags": [
+      "Samsung",
+      "samsung",
+      "microwave",
+      "eco",
+      "mode"
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Samsung MG23K3575AS/SV energy saving controls",
+        "url": "https://manualsdump.com/en/manuals/samsung-mg23k3575as-sv/362897/55",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      },
+      {
+        "title": "Samsung’s CE107FT-S/SLI instructions",
+        "url": "https://manualsdump.com/en/manuals/samsung-ce107ft-s-sli/379734/103",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-24T07:00:00.000Z"
+  },
+  {
+    "slug": "seagate-barracuda-7200-7-jumpers",
+    "brand": "Seagate",
+    "type": "Drive settings",
+    "category": "devices",
+    "title": "Seagate Barracuda 7200.7 jumper settings for master, slave and cable select",
+    "answer": "The 7200.7 PATA drive uses pins 7 and 8 for master, no jumper for slave, or pins 5 and 6 for cable select. The SATA version has a separate connection to the controller and needs no master or slave selection.",
+    "scope": "The pin numbers refer to Figure 1 in Seagate’s 7200.7 PATA guide. They do not apply to a SATA drive or other Barracuda generations.",
+    "takeaway": "Identify the interface on the label first. On PATA, read the numbered diagram before moving a jumper.",
+    "shortTitle": "Seagate Barracuda 7200.7 jumper settings for master, slave and cable select",
+    "description": "The 7200.7 PATA drive uses pins 7 and 8 for master, no jumper for slave, or pins 5 and 6 for cable select.",
+    "diagram": "controls",
+    "tags": [
+      "Seagate",
+      "seagate",
+      "barracuda",
+      "7200",
+      "7",
+      "jumpers"
+    ],
+    "related": [
+      "asus-boot-override"
+    ],
+    "sources": [
+      {
+        "title": "Seagate 7200.7 SATA installation guide",
+        "url": "https://www.seagate.com/staticfiles/support/disc/iguides/sata/100270027h.pdf#page=1",
+        "note": "Guide section — Which version is on your desk?"
+      },
+      {
+        "title": "Seagate’s PATA jumper table and Figure 1",
+        "url": "https://www.seagate.com/staticfiles/support/disc/manuals/ata/100217279nBarr7200.7.pdf#page=29",
+        "note": "Guide section — Match the PATA label to the diagram"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-24T16:00:00.000Z"
+  },
+  {
+    "slug": "genie-3024-sure-lock",
+    "brand": "Genie",
+    "type": "Opener controls",
+    "category": "home-systems",
+    "title": "Why won’t my Genie 3024 open from the wall console or remote?",
+    "answer": "A flashing indicator on the Genie Series III 37222R wall console means Sure-Lock is on. With the door closed, this setting can explain why both the console and the remote appear to have stopped working.",
+    "scope": "This indicator pattern is specific to the Series III console on compatible 3024 openers with the original Series III electronics.",
+    "takeaway": "Check the console version and indicator before buying a replacement remote or erasing any programmed controls.",
+    "shortTitle": "Why won’t my Genie 3024 open from the wall console or remote?",
+    "description": "A flashing indicator on the Genie Series III 37222R wall console means Sure-Lock is on.",
+    "diagram": "garage",
+    "tags": [
+      "Genie",
+      "genie",
+      "3024",
+      "sure",
+      "lock"
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "console compatibility guide",
+        "url": "https://store.geniecompany.com/blogs/genie-blog/buyer-s-guide-wall-consoles-and-push-buttons-for-genie-garage-door-openers",
+        "note": "Guide section — Identify the wall console first"
+      },
+      {
+        "title": "Genie’s Series III operation instructions",
+        "url": "https://store.geniecompany.com/pages/37222r-series-iii-wall-console-installation-instructions",
+        "note": "Guide section — If you intended to unlock the opener"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-25T07:00:00.000Z"
+  },
+  {
+    "slug": "samsung-printer-eco-mode",
+    "brand": "Samsung",
+    "type": "Print settings",
+    "category": "devices",
+    "title": "How to turn off Eco mode on a Samsung CLP-365W printer",
+    "answer": "Open Printing Preferences for the Samsung CLP-365W/XAA and choose Eco, then None. Printer Default follows the machine’s own settings, so selecting it can leave two pages on each sheet.",
+    "scope": "These option names come from the CLP-365W/XAA driver. A generic system driver may expose a different set of printing options.",
+    "takeaway": "Use None for a normal job and check the page layout in the application before sending a long document.",
+    "shortTitle": "How to turn off Eco mode on a Samsung CLP-365W printer",
+    "description": "Open Printing Preferences for the Samsung CLP-365W/XAA and choose Eco, then None.",
+    "diagram": "controls",
+    "tags": [
+      "Samsung",
+      "samsung",
+      "printer",
+      "eco",
+      "mode"
+    ],
+    "related": [
+      "brother-duplex-copy-flip"
+    ],
+    "sources": [
+      {
+        "title": "CLP-365W/XAA Eco options",
+        "url": "https://manualsdump.com/en/manuals/samsung-clp-365w-xaa/168234/38",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      },
+      {
+        "title": "HP’s ProXpress M3820 and M4020 guide",
+        "url": "https://support.hp.com/sg-en/document/c05655275",
+        "note": "Guide section — When the driver requests a password"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-25T16:00:00.000Z"
+  },
+  {
+    "slug": "husqvarna-rider-16-dimensions",
+    "brand": "Husqvarna",
+    "type": "Dimensions",
+    "category": "small-engines",
+    "title": "Husqvarna Rider 16 dimensions and weight with and without the deck",
+    "answer": "Husqvarna lists the Rider 16 at 2,145 mm long and 1,050 mm wide without its cutting unit. Its 245 kg service weight includes the cutting unit. Those figures describe two configurations.",
+    "scope": "The main figures apply to the Rider 16 with a Briggs & Stratton 28N707 engine. The separate Rider 16 C example uses different measurements.",
+    "takeaway": "Measure the mower in the configuration you plan to move. The listed cutting width cannot tell you whether it fits through a gate.",
+    "shortTitle": "Husqvarna Rider 16 dimensions and weight with and without the deck",
+    "description": "Husqvarna lists the Rider 16 at 2,145 mm long and 1,050 mm wide without its cutting unit. Its 245 kg service weight includes the cutting unit.",
+    "diagram": "dimensions",
+    "tags": [
+      "Husqvarna",
+      "husqvarna",
+      "rider",
+      "16",
+      "dimensions"
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Rider 16 technical data sheet",
+        "url": "https://manualsdump.com/en/manuals/husqvarna-rider_16/99684/43",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      },
+      {
+        "title": "2010 Rider 16 C table",
+        "url": "https://www.husqvarna.com/hbd/tdrdownload/v2/pub000046117/doc000082645/OM/l2tCXpHB9sgCBrK1aUfngY245LQ?httproute=True#page=34",
+        "note": "Guide section — Why the Rider 16 C figure differs"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-26T07:00:00.000Z"
+  },
+  {
+    "slug": "samsung-tv-eco-mode-dimming",
+    "brand": "Samsung",
+    "type": "Picture settings",
+    "category": "devices",
+    "title": "Why does my Samsung TV keep dimming with Eco mode off?",
+    "answer": "On the 2022 Samsung TV menu, turn off Brightness Optimisation under General & Privacy → Power and Energy Saving. If the picture still changes with the scene, check Contrast Enhancer separately.",
+    "scope": "The menu path is from Samsung’s 2022 TV support example. Regional spelling, menu names and available picture options vary by model.",
+    "takeaway": "Compare the same frame in different room lighting, then compare different scenes with the room lights unchanged.",
+    "shortTitle": "Why does my Samsung TV keep dimming with Eco mode off?",
+    "description": "On the 2022 Samsung TV menu, turn off Brightness Optimisation under General & Privacy → Power and Energy Saving.",
+    "diagram": "controls",
+    "tags": [
+      "Samsung",
+      "samsung",
+      "tv",
+      "eco",
+      "mode",
+      "dimming"
+    ],
+    "related": [
+      "philips-bdp2700-subtitle-shift"
+    ],
+    "sources": [
+      {
+        "title": "Samsung’s 2022 brightness checks",
+        "url": "https://www.samsung.com/uk/support/tv-audio-video/2022-how-to-troubleshoot-when-the-screen-brightness-of-your-samsung-tv-changes-automatically/",
+        "note": "Guide section — Does the screen follow the room lights?"
+      },
+      {
+        "title": "energy-saving menu guide",
+        "url": "https://www.samsung.com/ae/support/tv-audio-video/how-to-use-the-energy-saving-mode-on-the-samsung-smart-tv/",
+        "note": "Guide section — What if the energy controls are unavailable?"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-26T16:00:00.000Z"
+  },
+  {
+    "slug": "tp-link-wr840n-firmware-update",
+    "brand": "TP-Link",
+    "type": "Router settings",
+    "category": "devices",
+    "title": "How to choose the right firmware update for a TP-Link TL-WR840N",
+    "answer": "Match the TL-WR840N hardware version and purchase region before choosing a file. TP-Link lists V6 and V6.20 separately. Use the matching regional page and check the release notes before upgrading.",
+    "scope": "The version selector is from TP-Link UK. The local upload example is from the EU guide in range extender mode. Other interfaces can differ.",
+    "takeaway": "A newer release date is useful only after the hardware and region match. If either is unclear, stop before uploading.",
+    "shortTitle": "How to choose the right firmware update for a TP-Link TL-WR840N",
+    "description": "Match the TL-WR840N hardware version and purchase region before choosing a file. TP-Link lists V6 and V6.20 separately.",
+    "diagram": "controls",
+    "tags": [
+      "TP-Link",
+      "tp",
+      "link",
+      "wr840n",
+      "firmware",
+      "update"
+    ],
+    "related": [
+      "tp-link-easy-smart-discovery"
+    ],
+    "sources": [
+      {
+        "title": "UK TL-WR840N version selector",
+        "url": "https://www.tp-link.com/uk/support/download/tl-wr840n/v6/?app=web",
+        "note": "Guide section — Read the version twice"
+      },
+      {
+        "title": "TL-WR840N EU guide for range extender mode",
+        "url": "https://static.tp-link.com/upload/manual/2025/202502/20250207/1910013909_TL-WR840N%28EU%29_UG_REV6.2.1.pdf#page=163",
+        "note": "Guide section — Upload from a matching interface"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-27T07:00:00.000Z"
+  },
+  {
+    "slug": "crown-itech-8000-specs",
+    "brand": "Crown",
+    "type": "Amplifier specifications",
+    "category": "devices",
+    "title": "Crown I-Tech 8000 specs for 4 and 8 ohms, rack depth and weight",
+    "answer": "Crown rates the original I-T8000 at 4,000 W per channel into 4 ohms and 2,100 W per channel into 8 ohms in dual mode. The chassis is 16.2 inches deep and weighs 28 lb unpacked.",
+    "scope": "The figures are for the original I-Tech 8000 in Crown’s 4000, 6000 and 8000 series sheet. Later HD models have separate ratings.",
+    "takeaway": "For an equipment list, record the load, mode and per-channel value together. For a rack plan, allow extra room behind the chassis.",
+    "shortTitle": "Crown I-Tech 8000 specs for 4 and 8 ohms, rack depth and weight",
+    "description": "Crown rates the original I-T8000 at 4,000 W per channel into 4 ohms and 2,100 W per channel into 8 ohms in dual mode.",
+    "diagram": "dimensions",
+    "tags": [
+      "Crown",
+      "crown",
+      "itech",
+      "8000",
+      "specs"
+    ],
+    "related": [
+      "jbl-sr4719x-sr4733x-specs"
+    ],
+    "sources": [
+      {
+        "title": "I-Tech series output chart",
+        "url": "https://manualsdump.com/en/manuals/crown_audio-i-tech_4000-i-tech_8000-i-tech_6000/10692/1",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      },
+      {
+        "title": "Crown construction specifications",
+        "url": "https://manualsdump.com/en/manuals/crown_audio-i-tech_4000-i-tech_8000-i-tech_6000/10692/2",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-27T16:00:00.000Z"
+  },
+  {
+    "slug": "panasonic-landline-dial-lock",
+    "brand": "Panasonic",
+    "type": "Phone controls",
+    "category": "devices",
+    "title": "How to turn off Dial Lock on a Panasonic KX-TS560MX or KX-TS580MX",
+    "answer": "When the corded phone displays DIAL LOCKED, press DIAL LOCK, enter the current unit password and press ENTER. The same sequence switches the feature on, so check the indicator first.",
+    "scope": "This procedure covers the corded KX-TS560MX and KX-TS580MX. Cordless handset key locks, voicemail PINs and mobile SIM locks use different controls.",
+    "takeaway": "Check the display after entering the password. If only some numbers fail, check call restrictions before toggling Dial Lock again.",
+    "shortTitle": "How to turn off Dial Lock on a Panasonic KX-TS560MX or KX-TS580MX",
+    "description": "When the corded phone displays DIAL LOCKED, press DIAL LOCK, enter the current unit password and press ENTER.",
+    "diagram": "controls",
+    "tags": [
+      "Panasonic",
+      "panasonic",
+      "landline",
+      "dial",
+      "lock"
+    ],
+    "related": [
+      "panasonic-home-phone-caller-id-call-log"
+    ],
+    "sources": [
+      {
+        "title": "Panasonic MX dial-lock sequence",
+        "url": "https://manualsdump.com/en/manuals/panasonic-kx-ts560mx-kx-ts580mx/261326/18",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      },
+      {
+        "title": "the call restriction and unit password settings",
+        "url": "https://manualsdump.com/en/manuals/panasonic-kx-ts560mx-kx-ts580mx/261326/14",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-28T07:00:00.000Z"
+  },
+  {
+    "slug": "samsung-wb100-batteries",
+    "brand": "Samsung",
+    "type": "Camera batteries",
+    "category": "batteries",
+    "title": "Which batteries does the Samsung WB100 camera take?",
+    "answer": "The Samsung WB100 takes four AA batteries. Samsung recommends rechargeable batteries for best performance. Check the full camera name before ordering a pack or charger.",
+    "scope": "This answer covers the WB100 digital camera. Similar Samsung WB model numbers can refer to cameras with different battery compartments.",
+    "takeaway": "Keep four matching AA cells together as a set. Read the cell markings before choosing a charger.",
+    "shortTitle": "Which batteries does the Samsung WB100 camera take?",
+    "description": "The Samsung WB100 takes four AA batteries. Samsung recommends rechargeable batteries for best performance.",
+    "diagram": "controls",
+    "tags": [
+      "Samsung",
+      "samsung",
+      "wb100",
+      "batteries"
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "Samsung’s WB100 support listing",
+        "url": "https://www.samsung.com/uk/support/model.EC-WB100ZBABGB/",
+        "note": "Guide section — Confirm the model before shopping"
+      },
+      {
+        "title": "WB100 battery answer",
+        "url": "https://www.samsung.com/africa_en/support/cameras/what-type-of-batteries-does-the-wb100-use/",
+        "note": "Guide section — Confirm the model before shopping"
+      },
+      {
+        "title": "Energizer’s battery care guidance",
+        "url": "https://oem.energizer.com/english/dos-donts/",
+        "note": "Guide section — Can I mix new batteries with the old ones?"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-28T16:00:00.000Z"
+  },
+  {
+    "slug": "jbl-sr4719x-sr4733x-specs",
+    "brand": "JBL",
+    "type": "Speaker specifications",
+    "category": "devices",
+    "title": "How do JBL SR4719X and SR4733X specs compare at 4 ohms?",
+    "answer": "The SR4719X is a dual 18-inch subwoofer. The SR4733X is a two-way system with two 15-inch low-frequency drivers. Both appear in JBL’s 4-ohm column, but they serve different roles.",
+    "scope": "These specifications apply to the SR-X models ending in X. Check the model suffix and configuration against the label on each enclosure.",
+    "takeaway": "Start with what the cabinet reproduces, then read the recommended amplifier range for the exact mode in use.",
+    "shortTitle": "How do JBL SR4719X and SR4733X specs compare at 4 ohms?",
+    "description": "The SR4719X is a dual 18-inch subwoofer. The SR4733X is a two-way system with two 15-inch low-frequency drivers.",
+    "diagram": "controls",
+    "tags": [
+      "JBL",
+      "jbl",
+      "sr4719x",
+      "sr4733x",
+      "specs"
+    ],
+    "related": [
+      "crown-itech-8000-specs"
+    ],
+    "sources": [
+      {
+        "title": "SR4733X two-way description",
+        "url": "https://manualsdump.com/en/manuals/jbl-sr-x_series/11122/5",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      },
+      {
+        "title": "SR4719X subwoofer description",
+        "url": "https://manualsdump.com/en/manuals/jbl-sr-x_series/11122/6",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      },
+      {
+        "title": "JBL SR-X power table",
+        "url": "https://manualsdump.com/en/manuals/jbl-sr-x_series/11122/7",
+        "note": "Manufacturer documentation reproduced by manualsdump.com."
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-29T07:00:00.000Z"
+  },
+  {
+    "slug": "windows-safe-usb-removal",
+    "brand": "Microsoft",
+    "type": "Storage settings",
+    "category": "devices",
+    "title": "Do you need to eject a USB drive in Windows 11?",
+    "answer": "Windows lets a drive using Quick removal disconnect without an eject step once transfers have finished. Better performance permits cached writes and requires Safely Remove Hardware. Eject when you are unsure.",
+    "scope": "Microsoft documents these policies for external storage in Windows 10 and 11. The policy belongs to the device on that computer.",
+    "takeaway": "Finish the copy, close the files and eject the correct device. Check the drive policy if you need to know why Windows behaves differently.",
+    "shortTitle": "Do you need to eject a USB drive in Windows 11?",
+    "description": "Windows lets a drive using Quick removal disconnect without an eject step once transfers have finished. Eject when you are unsure.",
+    "diagram": "controls",
+    "tags": [
+      "Microsoft",
+      "windows",
+      "safe",
+      "usb",
+      "removal"
+    ],
+    "related": [
+      "behringer-x32-compact-usb-not-recognized"
+    ],
+    "sources": [
+      {
+        "title": "Microsoft’s eject instructions",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/safely-remove-hardware-in-windows",
+        "note": "Guide section — Find the right drive before ejecting"
+      },
+      {
+        "title": "Microsoft’s external storage policy explanation",
+        "url": "https://learn.microsoft.com/en-US/windows/client-management/client-tools/change-default-removal-policy-external-storage-media",
+        "note": "Guide section — Check which policy applies"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-29T16:00:00.000Z"
+  },
+  {
+    "slug": "tascam-dp-008ex-auto-punch",
+    "brand": "Tascam",
+    "type": "Recording",
+    "category": "devices",
+    "title": "How to rehearse and record an Auto Punch on the Tascam DP-008EX",
+    "answer": "Set IN and OUT around the passage, arm the intended track and press Record with IN/OUT. In Auto Punch mode, Play alone rehearses the edit. Holding Record and pressing Play commits a new take.",
+    "scope": "The button combinations and playback timing here are for the DP-008EX in multitrack operation. Other recorders handle rehearsal differently.",
+    "takeaway": "Use the change in what you hear at IN and OUT to check both edit points before recording over the original.",
+    "shortTitle": "How to rehearse and record an Auto Punch on the Tascam DP-008EX",
+    "description": "Set IN and OUT around the passage, arm the intended track and press Record with IN/OUT. In Auto Punch mode, Play alone rehearses the edit.",
+    "diagram": "controls",
+    "tags": [
+      "Tascam",
+      "tascam",
+      "dp",
+      "008ex",
+      "auto",
+      "punch"
+    ],
+    "related": [
+      "yamaha-p145-usb-midi-audio"
+    ],
+    "sources": [
+      {
+        "title": "Tascam’s instructions for setting edit points",
+        "url": "https://cf.tascam.com/wp-content/uploads/downloads/products/tascam/dp-008ex/e_dp-008ex_om_vc.pdf#page=53",
+        "note": "Guide section — Mark a passage you can play through"
+      },
+      {
+        "title": "DP-008EX rehearsal and recording controls",
+        "url": "https://cf.tascam.com/wp-content/uploads/downloads/products/tascam/dp-008ex/e_dp-008ex_om_vc.pdf#page=55",
+        "note": "Guide section — Record the replacement"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-30T07:00:00.000Z"
+  },
+  {
+    "slug": "nikon-z6ii-af-area-mode",
+    "brand": "Nikon",
+    "type": "Focus settings",
+    "category": "devices",
+    "title": "Which AF-area mode should I use on a Nikon Z6 II or Z7 II?",
+    "answer": "Choose Single-point AF for a precise stationary detail, Dynamic-area AF for a moving subject you can follow, or a people-detection area for portraits. Dynamic-area AF requires photo mode and AF-C.",
+    "scope": "The names and availability below refer to the Nikon Z6 II and Z7 II still-photo menus. The movie menu has a different selection.",
+    "takeaway": "Choose how focus should update first, then decide how much of the frame the camera can use to find your subject.",
+    "shortTitle": "Which AF-area mode should I use on a Nikon Z6 II or Z7 II?",
+    "description": "Choose Single-point AF for a precise stationary detail, Dynamic-area AF for a moving subject you can follow, or a people-detection area for portraits.",
+    "diagram": "controls",
+    "tags": [
+      "Nikon",
+      "nikon",
+      "z6ii",
+      "af",
+      "area",
+      "mode"
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "still photography i menu",
+        "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/07_the_i_menu_02.html",
+        "note": "Guide section — Two settings with similar names"
+      },
+      {
+        "title": "Nikon’s focus mode and area restrictions",
+        "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/05_basic_settings_01.html",
+        "note": "Guide section — Why Dynamic-area AF is missing"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-30T16:00:00.000Z"
+  },
+  {
+    "slug": "brother-duplex-copy-flip",
+    "brand": "Brother",
+    "type": "Copy settings",
+    "category": "devices",
+    "title": "How to make a two-sided copy on a Brother MFC-L2750DW without upside-down backs",
+    "answer": "Choose 1-sided to 2-sided for a stack of single-sided originals. For upright portrait pages, long-edge flip opens like a book. Short-edge flip turns the page over the top like a calendar.",
+    "scope": "This example uses the Brother MFC-L2750DW touchscreen. Other models in the same family have different original feeding and layout options.",
+    "takeaway": "Choose the sides of the original first and the edge you will turn second. A two-page proof catches both mistakes.",
+    "shortTitle": "How to make a two-sided copy on a Brother MFC-L2750DW without upside-down backs",
+    "description": "Choose 1-sided to 2-sided for a stack of single-sided originals. For upright portrait pages, long-edge flip opens like a book.",
+    "diagram": "controls",
+    "tags": [
+      "Brother",
+      "brother",
+      "duplex",
+      "copy",
+      "flip"
+    ],
+    "related": [
+      "scanner-adf-vs-glass"
+    ],
+    "sources": [
+      {
+        "title": "Brother’s two-sided copying examples",
+        "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_mfcl2750dw/sfgle/html/GUID-D22B31B3-1169-4414-B9BB-02E108DD4DB0_104.html",
+        "note": "Guide section — Set the copy layout"
+      },
+      {
+        "title": "MFC-L2750DW copy options",
+        "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_mfcl2750dw/use/html/GUID-C6DA21C7-5E9A-41B9-B730-D6F4F77B1C3C_103.html",
+        "note": "Guide section — Long edge or short edge?"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-31T07:00:00.000Z"
+  },
+  {
+    "slug": "brother-mfc-l3750cdw-mono",
+    "brand": "Brother",
+    "type": "Print settings",
+    "category": "devices",
+    "title": "How to force black-and-white printing on a Brother MFC-L3750CDW",
+    "answer": "Select Mono in the Brother driver’s Color/Mono control to print a document in black and white. Auto checks the data in the job and can treat a page that looks black as a color page.",
+    "scope": "The driver examples apply to the Brother MFC-L3750CDW. Operating system print dialogs and AirPrint queues can show different controls.",
+    "takeaway": "Choose Mono before sending the job. Keep Auto or Color available for pages where color carries information.",
+    "shortTitle": "How to force black-and-white printing on a Brother MFC-L3750CDW",
+    "description": "Select Mono in the Brother driver’s Color/Mono control to print a document in black and white.",
+    "diagram": "controls",
+    "tags": [
+      "Brother",
+      "brother",
+      "mfc",
+      "l3750cdw",
+      "mono"
+    ],
+    "related": [
+      "scanner-adf-vs-glass"
+    ],
+    "sources": [
+      {
+        "title": "black-and-white printing guidance",
+        "url": "https://support.brother.com/g/b/faqend.aspx?c=gb&faqid=faq00002617_001&lang=en&prod=mfcl3750cdw_us_eu_as",
+        "note": "Guide section — Set Mono for one job"
+      },
+      {
+        "title": "Brother Mac print options",
+        "url": "https://support.brother.com/g/s/id/htmldoc/mfc/cv_hll3290cdw/use/html/GUID-804467C5-15DC-4A82-9CA8-5E4C194E9D28_49.html",
+        "note": "Guide section — Where to look on a Mac"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2026-12-31T16:00:00.000Z"
+  },
+  {
+    "slug": "denon-avr-x1800h-subwoofer-level",
+    "brand": "Denon",
+    "type": "Audio settings",
+    "category": "devices",
+    "title": "How to change the subwoofer level for just one Denon AVR-X1800H input",
+    "answer": "Use OPTION → Channel Level Adjust while the input is playing to change bass for that source. Audio → Subwoofer Level Adjust changes the subwoofer channel across all inputs.",
+    "scope": "The paths apply to the North American AVR-X1800H. Speaker availability depends on the active signal, output and receiver configuration.",
+    "takeaway": "When one source sounds different, start with that input’s trim. Keep a note of the original value so you can undo the comparison.",
+    "shortTitle": "How to change the subwoofer level for just one Denon AVR-X1800H input",
+    "description": "Use OPTION → Channel Level Adjust while the input is playing to change bass for that source.",
+    "diagram": "controls",
+    "tags": [
+      "Denon",
+      "denon",
+      "avr",
+      "x1800h",
+      "subwoofer",
+      "level"
+    ],
+    "related": [
+      "receiver-av-sync-audio-delay"
+    ],
+    "sources": [
+      {
+        "title": "Denon’s input-specific channel controls",
+        "url": "https://manuals.denon.com/AVRX1800H/na/en/SEHFSYqmvyxgdd.php",
+        "note": "Guide section — The TV sounds fine but a console has too much bass"
+      },
+      {
+        "title": "Denon’s global subwoofer setting",
+        "url": "https://manuals.denon.com/AVRX1800H/NA/EN/HJWMSYicgodvht.php",
+        "note": "Guide section — What if every source is too quiet?"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-01T07:00:00.000Z"
+  },
+  {
+    "slug": "tp-link-mtu-vlan",
+    "brand": "TP-Link",
+    "type": "Switch settings",
+    "category": "devices",
+    "title": "What does MTU VLAN do on a TP-Link TL-SG108E?",
+    "answer": "MTU VLAN means Multi-Tenant Unit VLAN on the TL-SG108E V2. Each ordinary port can reach the designated uplink, while direct traffic between ordinary ports is isolated. The setting does not change packet size.",
+    "scope": "The port example refers to the TL-SG108E V2 and its Easy Smart VLAN modes. The actual uplink depends on your cabling and configuration.",
+    "takeaway": "Map the devices that need to talk directly before enabling this mode. A shared router and a shared local printer have different connectivity needs.",
+    "shortTitle": "What does MTU VLAN do on a TP-Link TL-SG108E?",
+    "description": "MTU VLAN means Multi-Tenant Unit VLAN on the TL-SG108E V2. The setting does not change packet size.",
+    "diagram": "controls",
+    "tags": [
+      "TP-Link",
+      "tp",
+      "link",
+      "mtu",
+      "vlan"
+    ],
+    "related": [
+      "tp-link-easy-smart-discovery"
+    ],
+    "sources": [
+      {
+        "title": "TP-Link’s explanation of the three VLAN modes",
+        "url": "https://static.tp-link.com/resources/document/TL-SG108E_V2_Easy_Smart_Configuration_Utility_UG.pdf#page=33",
+        "note": "Guide section — What the uplink actually connects"
+      },
+      {
+        "title": "TL-SG108E V2 uplink settings",
+        "url": "https://static.tp-link.com/res/down/doc/TL-SG108E_V2_UG.pdf#page=35",
+        "note": "Guide section — Find the selected port"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-01T16:00:00.000Z"
+  },
+  {
+    "slug": "canon-r6-mark-ii-depth-of-field-preview",
+    "brand": "Canon",
+    "type": "Camera settings",
+    "category": "devices",
+    "title": "How to preview depth of field on the Canon EOS R6 Mark II",
+    "answer": "Hold the depth-of-field preview button beside the lens to see the effect of the selected aperture. To preview changes continuously, choose Exposure+DOF under Display simulation.",
+    "scope": "These controls refer to the EOS R6 Mark II still-photo interface with the standard button assignment. Custom controls can change the shortcut.",
+    "takeaway": "Keep focus and framing fixed while comparing apertures. Check a detail in front of your subject and another behind it.",
+    "shortTitle": "How to preview depth of field on the Canon EOS R6 Mark II",
+    "description": "Hold the depth-of-field preview button beside the lens to see the effect of the selected aperture.",
+    "diagram": "controls",
+    "tags": [
+      "Canon",
+      "canon",
+      "r6",
+      "mark",
+      "ii",
+      "depth",
+      "of",
+      "field",
+      "preview"
+    ],
+    "related": [
+      "canon-r6-mark-ii-ae-lock"
+    ],
+    "sources": [
+      {
+        "title": "Canon’s preview button illustration",
+        "url": "https://cam.start.canon/en/C012/manual/c012.pdf#page=149",
+        "note": "Guide section — Find the button by feel"
+      },
+      {
+        "title": "Canon’s display simulation examples",
+        "url": "https://cam.start.canon/en/C012/manual/c012.pdf#page=329",
+        "note": "Guide section — Why the screen already shows the effect"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-02T07:00:00.000Z"
+  },
+  {
+    "slug": "zebra-123scan-programming-barcode",
+    "brand": "Zebra",
+    "type": "Scanner setup",
+    "category": "devices",
+    "title": "How to create and check a Zebra 123Scan programming barcode",
+    "answer": "Build a configuration for the scanner model in Zebra 123Scan, save it and generate a Barcode Report. Check the supported models on the report before scanning the programming code.",
+    "scope": "This workflow uses Zebra’s DS82 series guidance. Available parameters and supported deployment methods depend on the scanner and plug-in.",
+    "takeaway": "Keep the original settings and the new configuration in separate files. Verify a real scan on one unit before changing a group.",
+    "shortTitle": "How to create and check a Zebra 123Scan programming barcode",
+    "description": "Build a configuration for the scanner model in Zebra 123Scan, save it and generate a Barcode Report.",
+    "diagram": "controls",
+    "tags": [
+      "Zebra",
+      "zebra",
+      "123scan",
+      "programming",
+      "barcode"
+    ],
+    "related": [
+      "code-128-vs-gs1-128"
+    ],
+    "sources": [
+      {
+        "title": "Zebra’s DS82 series setup methods",
+        "url": "https://docs.zebra.com/us/en/scanners/general/ds8-series/ds82-prg/c-param-desc-123scan-software-tools/c-param-desc-123scan.html",
+        "note": "Guide section — Start with one known scanner"
+      },
+      {
+        "title": "Zebra 123Scan utility and documentation",
+        "url": "https://techdocs.zebra.com/dcs/scanners/123scan/",
+        "note": "Guide section — Apply it to a test unit"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-02T16:00:00.000Z"
+  },
+  {
+    "slug": "casio-5611-stopwatch-split-time",
+    "brand": "Casio",
+    "type": "Watch controls",
+    "category": "devices",
+    "title": "Casio 5611 split time explained and how to unfreeze the stopwatch",
+    "answer": "When SPL flashes on a Casio module 5611, press A once to release the split display. The stopwatch has kept counting. Press D when you want to stop the measurement itself.",
+    "scope": "The button letters below follow Casio’s module 5611 drawing. Check the module number on the case back before following the sequence.",
+    "takeaway": "A split captures the time since the start. Read it before releasing it, especially when timing two people in the same race.",
+    "shortTitle": "Casio 5611 split time explained and how to unfreeze the stopwatch",
+    "description": "When SPL flashes on a Casio module 5611, press A once to release the split display. The stopwatch has kept counting.",
+    "diagram": "controls",
+    "tags": [
+      "Casio",
+      "casio",
+      "5611",
+      "stopwatch",
+      "split",
+      "time"
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "5611 operation guide",
+        "url": "https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/56/5611/qw5611_EN.pdf#page=3",
+        "note": "Guide section — What the frozen number means"
+      },
+      {
+        "title": "Casio’s module 3564 example",
+        "url": "https://support.casio.com/global/en/wat/manual/3564_en/AHNISYotemjqyt.html",
+        "note": "Guide section — Split time compared with lap time"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-03T07:00:00.000Z"
+  },
+  {
+    "slug": "dvi-i-vs-dvi-d-vga",
+    "brand": "DVI",
+    "type": "Display connectors",
+    "category": "devices",
+    "title": "Which DVI-I or DVI-D adapter works with a VGA monitor?",
+    "answer": "A passive VGA adapter can work with an analog-capable DVI-I output. DVI-D carries digital video only, so a VGA-only monitor needs an active converter in the correct direction.",
+    "scope": "The examples assume a computer sending video to a monitor. Connector shape, supported signals and resolution depend on both devices.",
+    "takeaway": "Read the source output and display input in that order. A cable that fits can still lack the signal the screen needs.",
+    "shortTitle": "Which DVI-I or DVI-D adapter works with a VGA monitor?",
+    "description": "A passive VGA adapter can work with an analog-capable DVI-I output.",
+    "diagram": "controls",
+    "tags": [
+      "DVI",
+      "dvi",
+      "i",
+      "vs",
+      "d",
+      "vga"
+    ],
+    "related": [],
+    "sources": [
+      {
+        "title": "guide to DVI connector types",
+        "url": "https://dl.dell.com/topicspdf/inspiron-15-7501-laptop_Reference-Guide9_en-us.pdf#page=37",
+        "note": "Guide section — Check the signal at each end"
+      },
+      {
+        "title": "Dell’s DVI-D adapter guidance",
+        "url": "https://www.dell.com/en-us/shopping/dvi-d-adapters",
+        "note": "Guide section — Why a passive plug can give a black screen"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-03T16:00:00.000Z"
+  },
+  {
+    "slug": "tp-link-easy-smart-discovery",
+    "brand": "TP-Link",
+    "type": "Switch software",
+    "category": "devices",
+    "title": "TP-Link Easy Smart Configuration Utility finds my switch but won’t open it",
+    "answer": "A switch can appear in Easy Smart discovery while its management address is on a different subnet from your computer. Refresh the list, confirm the model, then compare the two network settings before changing anything.",
+    "scope": "The discovery example uses TP-Link’s Easy Smart utility. The subnet and save behavior described here are documented for TL-SG108E V2.",
+    "takeaway": "A visible row confirms discovery. Compare addresses and hardware versions before treating a failed login as a password problem.",
+    "shortTitle": "TP-Link Easy Smart Configuration Utility finds my switch but won’t open it",
+    "description": "A switch can appear in Easy Smart discovery while its management address is on a different subnet from your computer.",
+    "diagram": "controls",
+    "tags": [
+      "TP-Link",
+      "tp",
+      "link",
+      "easy",
+      "smart",
+      "discovery"
+    ],
+    "related": [
+      "tp-link-mtu-vlan"
+    ],
+    "sources": [
+      {
+        "title": "TP-Link discovery guide",
+        "url": "https://static.tp-link.com/upload/manual/2025/202510/20251023/1910013735_Easy%20Smart%20Configuration%20Utility_UG_1022.pdf#page=13",
+        "note": "Guide section — If the list is empty"
+      },
+      {
+        "title": "TL-SG108E V2 utility guide",
+        "url": "https://static.tp-link.com/resources/document/TL-SG108E_V2_Easy_Smart_Configuration_Utility_UG.pdf#page=13",
+        "note": "Guide section — If a row appears but login fails"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-04T07:00:00.000Z"
+  },
+  {
+    "slug": "code-128-vs-gs1-128",
+    "brand": "GS1",
+    "type": "Barcode formats",
+    "category": "devices",
+    "title": "Why do parentheses disappear when scanning GS1-128 barcodes?",
+    "answer": "GS1-128 uses Code 128 with a leading FNC1 after the start character and defined fields. The parentheses around field identifiers are printed for readers. They are normally absent from the scanned data.",
+    "scope": "This example explains GS1-128 field structure. What appears in a text box also depends on scanner output settings and application parsing.",
+    "takeaway": "Check where each value ends. Missing printed parentheses are expected, but a missing field separator can merge two values.",
+    "shortTitle": "Why do parentheses disappear when scanning GS1-128 barcodes?",
+    "description": "GS1-128 uses Code 128 with a leading FNC1 after the start character and defined fields. The parentheses around field identifiers are printed for readers.",
+    "diagram": "controls",
+    "tags": [
+      "GS1",
+      "code",
+      "128",
+      "vs",
+      "gs1"
+    ],
+    "related": [
+      "zebra-123scan-programming-barcode"
+    ],
+    "sources": [
+      {
+        "title": "GS1 identifier table",
+        "url": "https://ref.gs1.org/standards/genspecs/17.1.0/#page=129",
+        "note": "Guide section — Look at the characters below the bars"
+      },
+      {
+        "title": "GS1 explanation of the brackets",
+        "url": "https://support.gs1.org/support/solutions/articles/43000734297/",
+        "note": "Guide section — Look at the characters below the bars"
+      },
+      {
+        "title": "GS1-128 symbol format",
+        "url": "https://support.gs1.org/support/solutions/articles/43000734455/",
+        "note": "Guide section — What makes the symbol GS1-128?"
+      },
+      {
+        "title": "FNC1 separates fields of this kind",
+        "url": "https://support.gs1.org/support/solutions/articles/43000734196-what-is-the-function-1-character-fnc1-and-what-is-it-used-for-",
+        "note": "Guide section — What if the lot comes first?"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-04T16:00:00.000Z"
+  },
+  {
+    "slug": "yamaha-p145-usb-midi-audio",
+    "brand": "Yamaha",
+    "type": "Recording",
+    "category": "devices",
+    "title": "Can the Yamaha P-145 send both MIDI and piano audio over USB?",
+    "answer": "Yes. The USB TO HOST port on the Yamaha P-145 carries both MIDI and audio. Choose a MIDI track to edit notes or an audio track to capture the piano sound you hear.",
+    "scope": "The hardware example is the P-145. Computer drivers, monitoring controls and track names depend on your operating system and recording application.",
+    "takeaway": "Record a few notes and look at the result. A grid of note events and an audio waveform give you different editing options.",
+    "shortTitle": "Can the Yamaha P-145 send both MIDI and piano audio over USB?",
+    "description": "Yes. The USB TO HOST port on the Yamaha P-145 carries both MIDI and audio.",
+    "diagram": "controls",
+    "tags": [
+      "Yamaha",
+      "yamaha",
+      "p145",
+      "usb",
+      "midi",
+      "audio"
+    ],
+    "related": [
+      "tascam-dp-008ex-auto-punch"
+    ],
+    "sources": [
+      {
+        "title": "P-145 owner’s guide, page 8",
+        "url": "https://www.maene.nl/media/akeneo_connector/media_files/Y/a/Yamaha_P_145_Manual_ENG_9709.pdf#page=8",
+        "note": "Yamaha P-145 and P-143 owner’s guide hosted by Maene."
+      },
+      {
+        "title": "Yamaha’s audio recording guidance",
+        "url": "https://manual.yamaha.com/mi/common/computer/en/computer_en_rm_y0_07.htm",
+        "note": "Guide section — The notes appear but there is no sound"
+      },
+      {
+        "title": "Local Control and MIDI routing",
+        "url": "https://manual.yamaha.com/mi/common/computer/en/computer_en_rm_y0_06.htm",
+        "note": "Guide section — Why every key sounds twice"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-05T07:00:00.000Z"
+  },
+  {
+    "slug": "philips-bdp2700-subtitle-shift",
+    "brand": "Philips",
+    "type": "Playback settings",
+    "category": "devices",
+    "title": "How to move subtitles up or down on a Philips BDP2700 Blu-ray player",
+    "answer": "During playback, press OPTIONS, choose Subtitle Shift and press OK. Use the up and down navigation buttons to move the text, then press OK again to keep the position.",
+    "scope": "Philips documents this control on the BDP2700/05. Subtitle support depends on what the player is decoding and the format of the video.",
+    "takeaway": "First identify which device is drawing the captions. The player can reposition supported subtitles from its own playback.",
+    "shortTitle": "How to move subtitles up or down on a Philips BDP2700 Blu-ray player",
+    "description": "During playback, press OPTIONS, choose Subtitle Shift and press OK.",
+    "diagram": "controls",
+    "tags": [
+      "Philips",
+      "philips",
+      "bdp2700",
+      "subtitle",
+      "shift"
+    ],
+    "related": [
+      "receiver-av-sync-audio-delay"
+    ],
+    "sources": [
+      {
+        "title": "Subtitle Shift on the BDP2700/05",
+        "url": "https://www.usa.philips.com/c-p/BDP2700_05/2000-series-blu-ray-disc-player",
+        "note": "Guide section — When the bottom line gets cut off"
+      },
+      {
+        "title": "BDP2700 playback controls",
+        "url": "https://www.documents.philips.com/assets/20231128/9d59f2a57857485eaa84b0c800794738.pdf#page=14",
+        "note": "Guide section — When the option has no effect"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-05T16:00:00.000Z"
+  },
+  {
+    "slug": "fujifilm-x-t5-shutter-speed-dial",
+    "brand": "Fujifilm",
+    "type": "Exposure settings",
+    "category": "devices",
+    "title": "What do A, T and the numbers mean on the Fujifilm X-T5 shutter speed dial?",
+    "answer": "A lets the X-T5 select the shutter speed. A numbered position sets a starting speed you can fine-tune with the rear dial. At T, use the command dial to choose a timed exposure.",
+    "scope": "These examples use the X-T5 still-photo controls and standard command dial assignments. Lens aperture controls can change how you enter each mode.",
+    "takeaway": "Read the speed on the screen after turning a dial. It includes the finer adjustment that the engraved top dial cannot show.",
+    "shortTitle": "What do A, T and the numbers mean on the Fujifilm X-T5 shutter speed dial?",
+    "description": "A lets the X-T5 select the shutter speed. A numbered position sets a starting speed you can fine-tune with the rear dial.",
+    "diagram": "controls",
+    "tags": [
+      "Fujifilm",
+      "fujifilm",
+      "x",
+      "t5",
+      "shutter",
+      "speed",
+      "dial"
+    ],
+    "related": [
+      "nikon-z6ii-af-area-mode"
+    ],
+    "sources": [
+      {
+        "title": "Fujifilm’s shutter-priority example",
+        "url": "https://app.fujifilm-dsc.com/en/manual/x-t5/x-t5_manual_en_s_f.pdf#page=101",
+        "note": "Guide section — Choose a speed for action"
+      },
+      {
+        "title": "X-T5 timed exposure controls",
+        "url": "https://app.fujifilm-dsc.com/en-int/manual/x-t5/taking_photo/shooting_mode/",
+        "note": "Guide section — Use T for a timed night exposure"
+      },
+      {
+        "title": "Fujifilm’s command dial assignments",
+        "url": "https://fujifilm-dsc.com/en-int/manual/x-t5/menu_setup/button-dial_setting/",
+        "note": "Guide section — If the rear dial seems to do nothing"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-06T07:00:00.000Z"
+  },
+  {
+    "slug": "denon-avr-x1800h-speaker-impedance",
+    "brand": "Denon",
+    "type": "Speaker settings",
+    "category": "devices",
+    "title": "Which impedance setting should I use for mixed speakers on a Denon AVR-X1800H?",
+    "answer": "Use the lowest nominal impedance among the speakers driven by the AVR-X1800H. If the fronts are 8 ohms and the center is 6 ohms, Denon specifies the 6-ohm setting.",
+    "scope": "Denon specifies 4–16 ohms for this receiver. The examples assume one suitable passive speaker on each amplifier channel and the documented front panel.",
+    "takeaway": "List the impedance of each connected speaker before using the menu. A single lower-rated speaker can change the selection.",
+    "shortTitle": "Which impedance setting should I use for mixed speakers on a Denon AVR-X1800H?",
+    "description": "Use the lowest nominal impedance among the speakers driven by the AVR-X1800H.",
+    "diagram": "controls",
+    "tags": [
+      "Denon",
+      "denon",
+      "avr",
+      "x1800h",
+      "speaker",
+      "impedance"
+    ],
+    "related": [
+      "denon-avr-x1800h-subwoofer-level"
+    ],
+    "sources": [
+      {
+        "title": "Denon’s North American AVR-X1800H instructions",
+        "url": "https://manuals.denon.com/avrx1800h/NA/EN/DRDZSYrhoargxb.php",
+        "note": "Guide section — Find Sp.Imp. on the receiver"
+      },
+      {
+        "title": "Denon speaker connection precautions",
+        "url": "https://manuals.denon.com/AVRX1800H/EU/EN/download.php?filename=%2FAVRX1800H%2FEU%2FEN%2Fpdf%2FAVRX1800H_EU_EN.pdf#page=35",
+        "note": "Guide section — Before changing any speaker connections"
+      }
+    ],
+    "checkedDate": "2026-12-12",
+    "publishAt": "2027-01-06T16:00:00.000Z"
   }
 ]

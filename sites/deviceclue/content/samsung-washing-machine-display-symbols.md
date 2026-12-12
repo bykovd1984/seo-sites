@@ -26,6 +26,8 @@ Compare the shape and the label beside it. For example, Samsung uses a tub with 
 
 On a washer labelled **Delay End**, the time includes the wash itself. If you set a three-hour delay at noon, the washer aims to finish at 3 pm. It waits before starting if the selected programme takes less than three hours. An hourglass beside the time during a running wash shows how long that cycle has left. [Samsung UK’s Delay End guide](https://www.samsung.com/uk/support/home-appliances/how-do-i-set-up-the-delay-end-function-on-my-washing-machine/)
 
+On the [Samsung panel with Delay End and Start/Pause](https://www.samsung.com/ph/support/home-appliances/how-can-i-use-the-delay-end-function-on-my-washing-machine/), select the cycle and options first. Set the number of hours to the desired finish and press **Start/Pause**. Samsung gives a 1–24 hour range in one-hour steps for this example. To cancel a pending delay on this panel, use **Power** to restart the washer. If washing has already begun, use the normal pause instructions and wait for the door to unlock.
+
 ## The drum symbol flashes after a wash
 
 On panels with **Eco Drum Clean** or **Eco Drum Clean+**, take the laundry out and run the named programme with the drum empty. Leave out ordinary laundry detergent. Samsung gives a 40-wash reminder for the Eco Drum Clean+ example in its guide. Other models can use a different interval. [Samsung UK’s drum-cleaning instructions](https://www.samsung.com/uk/support/home-appliances/check-the-cleaning-functions-and-sections-on-the-washing-machine/)
