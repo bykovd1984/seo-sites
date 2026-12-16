@@ -5,6 +5,7 @@
 - Content source: content/catalog.json and Markdown. Run npm run db:seed after editing.
 - Preserve manufacturer citations, product-specific conditions, AI illustration labels and honest review status.
 - Never invent SEO metrics or independent test results.
+- Each site's tests/seo-guard.json freezes published article URLs and records primary queries. A new article adds its URL and a primary query taken from saved research, with its source. Never rename or remove a frozen URL without a 301 redirect. npm test rejects lost URLs and articles that compete for the same query or title.
 - Keep secrets, runtime databases and local research out of Git.
 - Validate with npm test, npm run db:seed, npm run build and npm run typecheck.
 - Main deploys through .github/workflows/deploy.yml to the VPS runner labelled seo-sites.

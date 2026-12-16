@@ -1,0 +1,15 @@
+{
+  "note": "Published article URLs must keep resolving. Add every new article URL here. Removing or renaming one needs a deliberate 301 redirect first. Primary keywords are read from each article seo.json.",
+  "frozenUrls": [
+    "/poradniki/farba-odchodzi-z-tasma",
+    "/poradniki/smugi-na-suficie-po-malowaniu",
+    "/poradniki/smugi-na-scianie-po-malowaniu",
+    "/poradniki/farba-nie-kryje-sciany",
+    "/poradniki/gladz-na-starej-farbie",
+    "/poradniki/farba-odchodzi-przy-malowaniu-walkiem",
+    "/poradniki/akryl-przed-czy-po-malowaniu",
+    "/poradniki/odpylanie-scian-po-szlifowaniu",
+    "/poradniki/farba-na-plamy-i-zacieki",
+    "/poradniki/ile-schnie-farba-na-scianie"
+  ]
+}

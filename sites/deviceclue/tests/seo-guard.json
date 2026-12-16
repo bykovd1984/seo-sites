@@ -1,0 +1,387 @@
+{
+  "note": "Published article URLs must keep resolving: add every new article URL to frozenUrls, and add a 301 redirect before removing or renaming one. Each new article also needs a primary query taken from saved research, with its source. Articles listed in withoutRecordedQuery predate this rule; that list may only shrink.",
+  "frozenUrls": [
+    "/guides/zanussi-oven-clock",
+    "/guides/hoshizaki-ice-machine-beeping",
+    "/guides/beko-oven-symbols",
+    "/guides/smeg-oven-clock",
+    "/guides/honeywell-thermostat-battery-replacement",
+    "/guides/choke-symbols-on-off",
+    "/guides/fridge-coldest-setting",
+    "/guides/craftsman-garage-door-troubleshooting",
+    "/guides/sul-on-battery-charger",
+    "/guides/sulfated-battery-meaning",
+    "/guides/electrolux-oven-clock",
+    "/guides/craftsman-garage-door-opener-reset",
+    "/guides/fisher-paykel-dishwasher-not-draining",
+    "/guides/fisher-paykel-dishdrawer-f1-error",
+    "/guides/aeg-oven-symbols",
+    "/guides/zanussi-dishwasher-symbols",
+    "/guides/honeywell-thermostat-recovery-mode",
+    "/guides/craftsman-garage-door-remote-programming",
+    "/guides/craftsman-garage-door-keypad-programming",
+    "/guides/kenmore-oven-self-clean",
+    "/guides/hoshizaki-ice-machine-not-making-ice",
+    "/guides/how-to-desulfate-a-battery",
+    "/guides/la-crosse-clock-setting",
+    "/guides/schlage-lock-battery-replacement",
+    "/guides/honeywell-thermostat-reset",
+    "/guides/sharp-printer-default-admin-password",
+    "/guides/bertazzoni-oven-symbols",
+    "/guides/zanussi-oven-symbols",
+    "/guides/stihl-choke-symbols",
+    "/guides/fisher-paykel-oven-clock",
+    "/guides/defy-fridge-temperature-settings",
+    "/guides/craftsman-garage-remote-battery",
+    "/guides/jet-jps-10ts-dimensions-weight",
+    "/guides/millermatic-350p-settings",
+    "/guides/craftsman-garage-remote-not-working",
+    "/guides/oven-door-glass-removal",
+    "/guides/hoshizaki-ice-machine-reset-button",
+    "/guides/millermatic-175-specifications",
+    "/guides/hp-designjet-t520-not-printing",
+    "/guides/la-crosse-atomic-clock-reset",
+    "/guides/electrolux-oven-symbols",
+    "/guides/fisher-paykel-fridge-filter-reset",
+    "/guides/singer-4423-threading-bobbin",
+    "/guides/uniden-bc75xlt-all-lockout",
+    "/guides/lifebreath-hrv-flashing-light",
+    "/guides/trane-chiller-latched-fault",
+    "/guides/vtech-phone-ringer-volume",
+    "/guides/att-phone-out-of-range-no-power",
+    "/guides/avaya-phone-do-not-disturb",
+    "/guides/mitel-phone-transfer-call",
+    "/guides/mitel-phone-call-forwarding",
+    "/guides/hp-officejet-6500-ink-replacement",
+    "/guides/kenmore-washer-not-filling-with-water",
+    "/guides/hitachi-washing-machine-c1-c2-errors",
+    "/guides/samsung-powerbot-not-charging",
+    "/guides/samsung-powerbot-c03-c05-errors",
+    "/guides/omron-hem-907xl-error-codes",
+    "/guides/vtech-ds6751-set-date-time",
+    "/guides/frigidaire-fget3065pf-set-oven-clock",
+    "/guides/omron-hbp-1300-e1-e2-errors",
+    "/guides/husqvarna-yth18542-deck-belt-routing",
+    "/guides/american-standard-washbrook-urinal-dimensions",
+    "/guides/miele-g643-g663-g843-dishwasher-dimensions",
+    "/guides/mtd-e640f-e660g-snowblower-belt-diagram",
+    "/guides/heat-glo-sl-750tr-log-placement",
+    "/guides/canon-ir3300-error-codes",
+    "/guides/omron-calibration",
+    "/guides/omron-symbols",
+    "/guides/samsung-washing-machine-display-symbols",
+    "/guides/brother-printer-wifi-reset",
+    "/guides/dymo-letratag-punctuation",
+    "/guides/mitel-5320e-missed-calls",
+    "/guides/mitel-5330-5340-speed-call-name",
+    "/guides/dimension-one-spa-code-32",
+    "/guides/carrier-30rap-t114",
+    "/guides/mitsubishi-mr-j2s-alarms",
+    "/guides/behringer-x32-computer-audio",
+    "/guides/avaya-2030-2050-outgoing-calls",
+    "/guides/panasonic-home-phone-caller-id-call-log",
+    "/guides/printer-bypass-tray",
+    "/guides/msi-z77a-gd65-jbat1",
+    "/guides/scansnap-ix1600-carrier-sheet",
+    "/guides/canon-auto-lighting-optimizer",
+    "/guides/audyssey-dsx",
+    "/guides/receiver-av-sync-audio-delay",
+    "/guides/asus-boot-override",
+    "/guides/sony-camera-black-gamma",
+    "/guides/sony-bdp-s3700-bd-live",
+    "/guides/zebra-ds82-bookland-ean-isbn",
+    "/guides/scanner-adf-vs-glass",
+    "/guides/camera-accessory-shoe-hot-cold",
+    "/guides/miele-m8260-2-set-clock",
+    "/guides/sharp-toner-replenishment-in-progress",
+    "/guides/avaya-extension-display-name",
+    "/guides/hp-41-07-12-tray-2",
+    "/guides/smeg-sf9315xr-cancel-minute-minder",
+    "/guides/kyocera-fax-u01095",
+    "/guides/behringer-x32-compact-usb-not-recognized",
+    "/guides/aeg-mcd1751e-microwave-clock",
+    "/guides/carrier-30rap-a152",
+    "/guides/brother-hl-2140-green-tab",
+    "/guides/canon-r6-mark-ii-ae-lock",
+    "/guides/hpe-smart-storage-administrator-boot",
+    "/guides/oven-broil-element-top",
+    "/guides/scansnap-ix1600-brake-roller",
+    "/guides/carrier-30rap-t197",
+    "/guides/canon-r6-mark-ii-sensor-cleaning",
+    "/guides/samsung-microwave-eco-mode",
+    "/guides/seagate-barracuda-7200-7-jumpers",
+    "/guides/genie-3024-sure-lock",
+    "/guides/samsung-printer-eco-mode",
+    "/guides/husqvarna-rider-16-dimensions",
+    "/guides/samsung-tv-eco-mode-dimming",
+    "/guides/tp-link-wr840n-firmware-update",
+    "/guides/crown-itech-8000-specs",
+    "/guides/panasonic-landline-dial-lock",
+    "/guides/samsung-wb100-batteries",
+    "/guides/jbl-sr4719x-sr4733x-specs",
+    "/guides/windows-safe-usb-removal",
+    "/guides/tascam-dp-008ex-auto-punch",
+    "/guides/nikon-z6ii-af-area-mode",
+    "/guides/brother-duplex-copy-flip",
+    "/guides/brother-mfc-l3750cdw-mono",
+    "/guides/denon-avr-x1800h-subwoofer-level",
+    "/guides/tp-link-mtu-vlan",
+    "/guides/canon-r6-mark-ii-depth-of-field-preview",
+    "/guides/zebra-123scan-programming-barcode",
+    "/guides/casio-5611-stopwatch-split-time",
+    "/guides/dvi-i-vs-dvi-d-vga",
+    "/guides/tp-link-easy-smart-discovery",
+    "/guides/code-128-vs-gs1-128",
+    "/guides/yamaha-p145-usb-midi-audio",
+    "/guides/philips-bdp2700-subtitle-shift",
+    "/guides/fujifilm-x-t5-shutter-speed-dial",
+    "/guides/denon-avr-x1800h-speaker-impedance"
+  ],
+  "primaryQueries": {
+    "electrolux-oven-clock": {
+      "query": "how to reset clock on electrolux oven",
+      "source": "PUBLICATION.md"
+    },
+    "craftsman-garage-door-opener-reset": {
+      "query": "how to reset craftsman garage door opener",
+      "source": "PUBLICATION.md"
+    },
+    "fisher-paykel-dishwasher-not-draining": {
+      "query": "fisher paykel dishwasher not draining",
+      "source": "PUBLICATION.md"
+    },
+    "fisher-paykel-dishdrawer-f1-error": {
+      "query": "f1 fault on fisher and paykel dishwasher",
+      "source": "PUBLICATION.md"
+    },
+    "aeg-oven-symbols": {
+      "query": "aeg oven grill symbol",
+      "source": "PUBLICATION.md"
+    },
+    "zanussi-dishwasher-symbols": {
+      "query": "zanussi dishwasher symbols",
+      "source": "PUBLICATION.md"
+    },
+    "honeywell-thermostat-recovery-mode": {
+      "query": "honeywell thermostat recovery",
+      "source": "PUBLICATION-NOV-08.md"
+    },
+    "craftsman-garage-door-remote-programming": {
+      "query": "how to program craftsman garage door remote",
+      "source": "PUBLICATION-NOV-08.md"
+    },
+    "craftsman-garage-door-keypad-programming": {
+      "query": "how to reprogram craftsman garage door keypad",
+      "source": "PUBLICATION-NOV-08.md"
+    },
+    "kenmore-oven-self-clean": {
+      "query": "kenmore oven self clean",
+      "source": "PUBLICATION-NOV-08.md"
+    },
+    "hoshizaki-ice-machine-not-making-ice": {
+      "query": "hoshizaki ice machine not making ice",
+      "source": "PUBLICATION-NOV-08.md"
+    },
+    "how-to-desulfate-a-battery": {
+      "query": "how to desulfate a battery",
+      "source": "PUBLICATION-NOV-08.md"
+    },
+    "la-crosse-clock-setting": {
+      "query": "la crosse technology clock how to set time",
+      "source": "PUBLICATION-NOV-14.md"
+    },
+    "sharp-printer-default-admin-password": {
+      "query": "sharp default admin password",
+      "source": "PUBLICATION-NOV-14.md"
+    },
+    "bertazzoni-oven-symbols": {
+      "query": "bertazzoni oven symbols",
+      "source": "PUBLICATION-NOV-14.md"
+    },
+    "stihl-choke-symbols": {
+      "query": "choke symbol on stihl",
+      "source": "PUBLICATION-NOV-20.md"
+    },
+    "fisher-paykel-oven-clock": {
+      "query": "set clock fisher paykel oven",
+      "source": "PUBLICATION-NOV-20.md"
+    },
+    "defy-fridge-temperature-settings": {
+      "query": "defy double door fridge temperature settings",
+      "source": "PUBLICATION-NOV-20.md"
+    },
+    "craftsman-garage-remote-battery": {
+      "query": "how to change battery in craftsman garage door remote",
+      "source": "PUBLICATION-NOV-20.md"
+    },
+    "millermatic-350p-settings": {
+      "query": "millermatic 350p settings chart",
+      "source": "PUBLICATION-NOV-20.md"
+    },
+    "craftsman-garage-remote-not-working": {
+      "query": "craftsman garage door opener remote control not working",
+      "source": "PUBLICATION-NOV-26.md"
+    },
+    "oven-door-glass-removal": {
+      "query": "how to remove oven door glass",
+      "source": "PUBLICATION-NOV-26.md"
+    },
+    "hoshizaki-ice-machine-reset-button": {
+      "query": "hoshizaki ice machine reset button",
+      "source": "PUBLICATION-NOV-26.md"
+    },
+    "millermatic-175-specifications": {
+      "query": "millermatic 175 specs",
+      "source": "PUBLICATION-NOV-26.md"
+    },
+    "la-crosse-atomic-clock-reset": {
+      "query": "la crosse atomic clock reset",
+      "source": "PUBLICATION-NOV-26.md"
+    },
+    "electrolux-oven-symbols": {
+      "query": "electrolux oven symbols",
+      "source": "PUBLICATION-DEC-02.md"
+    },
+    "vtech-phone-ringer-volume": {
+      "query": "vtech phone ringer volume",
+      "source": "PUBLICATION-DEC-08.md"
+    },
+    "att-phone-out-of-range-no-power": {
+      "query": "what does out of range and no power at base mean on a at&t phone",
+      "source": "PUBLICATION-DEC-08.md"
+    },
+    "avaya-phone-do-not-disturb": {
+      "query": "avaya phone do not disturb",
+      "source": "PUBLICATION-DEC-08.md"
+    },
+    "mitel-phone-transfer-call": {
+      "query": "how to transfer a call on a mitel phone",
+      "source": "PUBLICATION-DEC-08.md"
+    },
+    "mitel-phone-call-forwarding": {
+      "query": "mitel call forwarding",
+      "source": "PUBLICATION-DEC-08.md"
+    },
+    "hp-officejet-6500-ink-replacement": {
+      "query": "hp officejet 6500 ink replacement",
+      "source": "PUBLICATION-DEC-08.md"
+    },
+    "kenmore-washer-not-filling-with-water": {
+      "query": "kenmore washer not filling with water",
+      "source": "PUBLICATION-DEC-08.md"
+    },
+    "hitachi-washing-machine-c1-c2-errors": {
+      "query": "hitachi washing machine error code",
+      "source": "PUBLICATION-DEC-08.md"
+    },
+    "samsung-powerbot-not-charging": {
+      "query": "samsung powerbot not charging",
+      "source": "PUBLICATION-DEC-08.md"
+    },
+    "samsung-powerbot-c03-c05-errors": {
+      "query": "samsung powerbot error c03",
+      "source": "PUBLICATION-DEC-08.md"
+    }
+  },
+  "withoutRecordedQuery": [
+    "zanussi-oven-clock",
+    "hoshizaki-ice-machine-beeping",
+    "beko-oven-symbols",
+    "smeg-oven-clock",
+    "honeywell-thermostat-battery-replacement",
+    "choke-symbols-on-off",
+    "fridge-coldest-setting",
+    "craftsman-garage-door-troubleshooting",
+    "sul-on-battery-charger",
+    "sulfated-battery-meaning",
+    "schlage-lock-battery-replacement",
+    "honeywell-thermostat-reset",
+    "zanussi-oven-symbols",
+    "jet-jps-10ts-dimensions-weight",
+    "hp-designjet-t520-not-printing",
+    "fisher-paykel-fridge-filter-reset",
+    "singer-4423-threading-bobbin",
+    "uniden-bc75xlt-all-lockout",
+    "lifebreath-hrv-flashing-light",
+    "trane-chiller-latched-fault",
+    "omron-hem-907xl-error-codes",
+    "vtech-ds6751-set-date-time",
+    "frigidaire-fget3065pf-set-oven-clock",
+    "omron-hbp-1300-e1-e2-errors",
+    "husqvarna-yth18542-deck-belt-routing",
+    "american-standard-washbrook-urinal-dimensions",
+    "miele-g643-g663-g843-dishwasher-dimensions",
+    "mtd-e640f-e660g-snowblower-belt-diagram",
+    "heat-glo-sl-750tr-log-placement",
+    "canon-ir3300-error-codes",
+    "omron-calibration",
+    "omron-symbols",
+    "samsung-washing-machine-display-symbols",
+    "brother-printer-wifi-reset",
+    "dymo-letratag-punctuation",
+    "mitel-5320e-missed-calls",
+    "mitel-5330-5340-speed-call-name",
+    "dimension-one-spa-code-32",
+    "carrier-30rap-t114",
+    "mitsubishi-mr-j2s-alarms",
+    "behringer-x32-computer-audio",
+    "avaya-2030-2050-outgoing-calls",
+    "panasonic-home-phone-caller-id-call-log",
+    "printer-bypass-tray",
+    "msi-z77a-gd65-jbat1",
+    "scansnap-ix1600-carrier-sheet",
+    "canon-auto-lighting-optimizer",
+    "audyssey-dsx",
+    "receiver-av-sync-audio-delay",
+    "asus-boot-override",
+    "sony-camera-black-gamma",
+    "sony-bdp-s3700-bd-live",
+    "zebra-ds82-bookland-ean-isbn",
+    "scanner-adf-vs-glass",
+    "camera-accessory-shoe-hot-cold",
+    "miele-m8260-2-set-clock",
+    "sharp-toner-replenishment-in-progress",
+    "avaya-extension-display-name",
+    "hp-41-07-12-tray-2",
+    "smeg-sf9315xr-cancel-minute-minder",
+    "kyocera-fax-u01095",
+    "behringer-x32-compact-usb-not-recognized",
+    "aeg-mcd1751e-microwave-clock",
+    "carrier-30rap-a152",
+    "brother-hl-2140-green-tab",
+    "canon-r6-mark-ii-ae-lock",
+    "hpe-smart-storage-administrator-boot",
+    "oven-broil-element-top",
+    "scansnap-ix1600-brake-roller",
+    "carrier-30rap-t197",
+    "canon-r6-mark-ii-sensor-cleaning",
+    "samsung-microwave-eco-mode",
+    "seagate-barracuda-7200-7-jumpers",
+    "genie-3024-sure-lock",
+    "samsung-printer-eco-mode",
+    "husqvarna-rider-16-dimensions",
+    "samsung-tv-eco-mode-dimming",
+    "tp-link-wr840n-firmware-update",
+    "crown-itech-8000-specs",
+    "panasonic-landline-dial-lock",
+    "samsung-wb100-batteries",
+    "jbl-sr4719x-sr4733x-specs",
+    "windows-safe-usb-removal",
+    "tascam-dp-008ex-auto-punch",
+    "nikon-z6ii-af-area-mode",
+    "brother-duplex-copy-flip",
+    "brother-mfc-l3750cdw-mono",
+    "denon-avr-x1800h-subwoofer-level",
+    "tp-link-mtu-vlan",
+    "canon-r6-mark-ii-depth-of-field-preview",
+    "zebra-123scan-programming-barcode",
+    "casio-5611-stopwatch-split-time",
+    "dvi-i-vs-dvi-d-vga",
+    "tp-link-easy-smart-discovery",
+    "code-128-vs-gs1-128",
+    "yamaha-p145-usb-midi-audio",
+    "philips-bdp2700-subtitle-shift",
+    "fujifilm-x-t5-shutter-speed-dial",
+    "denon-avr-x1800h-speaker-impedance"
+  ]
+}

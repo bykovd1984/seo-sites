@@ -1,0 +1,107 @@
+{
+  "note": "Published article URLs must keep resolving: add every new article URL to frozenUrls, and add a 301 redirect before removing or renaming one. Each article needs a primary query taken from saved research, with its source.",
+  "frozenUrls": [
+    "/guides/p0420-code/",
+    "/guides/p0300-code/",
+    "/guides/p0171-code/",
+    "/guides/flashing-check-engine-light/",
+    "/guides/car-wont-crank/",
+    "/guides/car-ac-not-blowing-cold/",
+    "/guides/car-overheating/",
+    "/guides/car-oil-leak/",
+    "/guides/alternator-replacement-cost/",
+    "/guides/starter-replacement-cost/",
+    "/guides/brake-pads-rotors-replacement-cost/",
+    "/guides/transmission-replacement-cost/",
+    "/guides/suspension-clunk-squeak/",
+    "/guides/blown-head-gasket-symptoms/",
+    "/guides/car-battery-drains-overnight/",
+    "/guides/bad-spark-plug-symptoms/",
+    "/guides/wheel-bearing-noise/",
+    "/guides/fuel-pump-replacement-cost/",
+    "/guides/catalytic-converter-replacement-cost/",
+    "/guides/how-long-do-brake-pads-last/"
+  ],
+  "primaryQueries": {
+    "p0420-code": {
+      "query": "p0420 code",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "p0300-code": {
+      "query": "p0300",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "p0171-code": {
+      "query": "p0171",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "flashing-check-engine-light": {
+      "query": "check engine light flashing",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "car-wont-crank": {
+      "query": "car won't crank",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "car-ac-not-blowing-cold": {
+      "query": "a c in car not blowing cold",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "car-overheating": {
+      "query": "car overheating",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "car-oil-leak": {
+      "query": "car leaking oil",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "alternator-replacement-cost": {
+      "query": "alternator replacement cost",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "starter-replacement-cost": {
+      "query": "how much to replace a starter",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "brake-pads-rotors-replacement-cost": {
+      "query": "cost to replace brake pads",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "transmission-replacement-cost": {
+      "query": "transmission replacement cost",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "suspension-clunk-squeak": {
+      "query": "squeaky suspension",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "blown-head-gasket-symptoms": {
+      "query": "blown head gasket symptoms",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "car-battery-drains-overnight": {
+      "query": "parasitic draw test",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "bad-spark-plug-symptoms": {
+      "query": "bad spark plug symptoms",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "wheel-bearing-noise": {
+      "query": "wheel bearing noise",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "fuel-pump-replacement-cost": {
+      "query": "fuel pump replacement cost",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "catalytic-converter-replacement-cost": {
+      "query": "how much is it to replace a catalytic converter",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    },
+    "how-long-do-brake-pads-last": {
+      "query": "how long do brake pads last",
+      "source": "research/auto-repair-us-20261108/articles-20/article-clusters.json (local research, not in Git)"
+    }
+  }
+}
